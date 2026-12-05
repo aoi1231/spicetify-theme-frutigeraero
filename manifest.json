@@ -1,0 +1,11 @@
+{
+  "name": "Frutiger Aero",
+  "description": "Estética Frutiger Aero (2005–2010): vidro branco estilo Windows 7, cidade ecofuturista no fundo, bolhas flutuantes que estouram no mouse, lens flare nas capas, ondas de água no clique, peixinho e borboleta. Destaques em ciano, aqua e verde-esmeralda.",
+  "preview": "screenshots/home.jpg",
+  "readme": "README.md",
+  "usercss": "user.css",
+  "schemes": "color.ini",
+  "include": ["https://aoi1231.github.io/spicetify-theme-frutigeraero/theme.js"],
+  "authors": [{ "name": "aoi1231", "url": "https://github.com/aoi1231" }],
+  "tags": ["light", "frutiger-aero", "glass", "wallpaper", "animated"]
+}
